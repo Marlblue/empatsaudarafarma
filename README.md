@@ -2,7 +2,7 @@
 
 Kode website apotek online [empatsaudarafarma.com](https://empatsaudarafarma.com): katalog, keranjang, checkout, dan admin panel untuk mengelola produk dan pesanan.
 
-Repo ini salinan kode untuk dibaca. Data toko diganti contoh, dan gambar selain logo diganti placeholder. Tampilan toko mengikuti situs referensi yang diminta klien.
+Data toko dan gambar selain logo di repo ini hanya contoh; yang asli dipasang saat deploy. Tampilan toko mengikuti situs referensi yang diminta klien.
 
 **Stack:** Next.js 16 (App Router, Server Actions) · React 19 · Tailwind CSS 4 · PostgreSQL · Prisma 7
 
@@ -24,6 +24,10 @@ pnpm dev
 ```
 
 Toko ada di http://localhost:3000 dan admin di http://localhost:3000/admin. Katalog awalnya kosong; isi lewat admin.
+
+## Deploy
+
+Push ke `main` membangun situs dan mengunggahnya ke cPanel lewat `.github/workflows/deploy.yml`. Data toko diambil dari Secret `STORE_DEFAULTS`, dan gambar asli dari folder `site-assets/` di server. Untuk mengganti gambar situs, ganti file di folder itu lalu jalankan deploy.
 
 ## Struktur
 

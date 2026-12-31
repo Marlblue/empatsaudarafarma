@@ -12,6 +12,7 @@
     "db:seed": "prisma db seed",
     "db:studio": "prisma studio",
     "postinstall": "prisma generate",
+    "deploy:pack": "node scripts/build-deploy.mjs",
     "db:export": "node scripts/export-sql.mjs",
     "images:webp": "node scripts/convert-webp.mjs"
   },

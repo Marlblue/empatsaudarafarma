@@ -1,0 +1,12 @@
+{
+  "whatsapp": "0812-0000-0000",
+  "csName": "Admin",
+  "address": "Jl. Contoh No. 1, Jakarta",
+  "banks": [
+    {
+      "bank": "BCA",
+      "number": "0000000000",
+      "holder": "Nama Pemilik"
+    }
+  ]
+}

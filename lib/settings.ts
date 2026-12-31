@@ -1,6 +1,8 @@
 import "server-only";
 import { cache } from "react";
 import { db } from "@/lib/db";
+// Isinya contoh. Saat deploy, file ini diganti dengan data toko asli dari Secret STORE_DEFAULTS.
+import store from "@/lib/store-defaults.json";
 
 export type BankAccount = { bank: string; number: string; holder: string };
 export type Highlight = { title: string; text: string };
@@ -38,15 +40,14 @@ export const DEFAULT_SETTINGS: StoreSettings = {
   storeName: "Empat Saudara Farma",
   tagline: "Apotek Online",
   logoUrl: "/images/site/logo.png",
-  whatsapp: "0812-0000-0000",
-  csName: "Admin",
+  whatsapp: store.whatsapp,
+  csName: store.csName,
   email: "",
-  address:
-    "Jl. Contoh No. 1, Jakarta",
+  address: store.address,
   hours: "Senin – Sabtu 09.30 – 17.00 WIB (Minggu tutup)",
   mapEmbedUrl: "",
   // Ubah rekening lewat Admin → Pengaturan Toko
-  banks: [{ bank: "BCA", number: "0000000000", holder: "Nama Pemilik" }],
+  banks: store.banks,
   tokopediaUrl: "https://www.tokopedia.com/",
   shopeeUrl: "https://shopee.co.id/",
   instagramUrl: "",
@@ -57,7 +58,7 @@ export const DEFAULT_SETTINGS: StoreSettings = {
     { title: "Gratis Ongkir dan COD (Bayar Di Tempat)", text: "Transaksi Via Marketplace" },
   ],
   services: [
-    { title: "Customer Service", text: "CS. Admin 0812-0000-0000" },
+    { title: "Customer Service", text: `CS. ${store.csName} ${store.whatsapp}` },
     { title: "Produk Berkualitas", text: "Jaminan kualitas produk terbaik untuk Anda" },
     { title: "Pengiriman Cepat", text: "Kurir terbaik untuk pengiriman cepat" },
   ],
